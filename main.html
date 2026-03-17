@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First Cool Page</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    text-align: center;
+    padding-top: 120px;
+    color: white;
+}
+
+h1{
+    font-size: 50px;
+    animation: float 3s infinite ease-in-out;
+}
+
+p{
+    font-size: 20px;
+}
+
+button{
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.1);
+    background-color: #ffd166;
+}
+
+#message{
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+@keyframes float{
+    0% {transform: translateY(0px);}
+    50% {transform: translateY(-10px);}
+    100% {transform: translateY(0px);}
+}
+</style>
+
+<script>
+function Hi(){
+    document.getElementById("message").innerHTML =
+    "🎉 Hello! You clicked the button!";
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>Welcome To My Page</h1>
+<p>This is my first interactive webpage.</p>
+
+<button onclick="Hi()">Click Me</button>
+
+<div id="message"></div>
+
+</body>
+</html>
